@@ -1,0 +1,99 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #0b2239;
+    min-height: 100vh;
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.quadro {
+    width: 260px;
+    height: 240px;
+    padding: 16px;
+    background-color: #132f4c;
+    border: 1px dashed #2c4c6e;
+    border-radius: 10px;
+    display: flex;
+    gap: 4px;
+}
+
+.caixa {
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+}
+
+.c1 { background-color: #90caf9; }
+.c2 { background-color: #64b5f6; }
+.c3 { background-color: #42a5f5; }
+.c4 { background-color: #2962ff; }
+
+/* Quadro 1: linha no canto superior esquerdo */
+.q1 {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+/* Quadro 2: coluna, alinhada à esquerda, de baixo pra cima */
+.q2 {
+    flex-direction: column-reverse;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+/* Quadro 3: coluna centralizada e distribuída */
+.q3 {
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Quadro 4: linha, centro vertical, encostado à direita */
+.q4 {
+    justify-content: flex-end;
+    align-items: center;
+}
+
+/* Quadro 5: linha no rodapé, à esquerda */
+.q5 {
+    justify-content: flex-start;
+    align-items: flex-end;
+}
+
+/* Quadro 6: segunda caixa ocupa mais espaço */
+.q6 .c2 {
+    flex-grow: 1;
+}
+
+/* Quadro 7: terceira caixa branca */
+.q7 .c3 {
+    background-color: white;
+}
+
+/* Quadro 8: grade 2x2 centralizada */
+.q8 {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    gap: 8px;
+}
+
+.q8 .caixa {
+    width: calc(50% - 4px);
+    height: 84px;
+}
